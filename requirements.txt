@@ -1,0 +1,7 @@
+﻿torch
+numpy
+matplotlib
+graphviz
+ipykernel
+jupyter
+tqdm

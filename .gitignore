@@ -1,0 +1,16 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+**/.ipynb_checkpoints/
+nn-zero-to-hero-master/
+
+build-nanogpt-master/edu_fineweb10B/
+build-nanogpt-master/hellaswag/
+build-nanogpt-master/log/
+build-nanogpt-master/*.pt
+makemore-master/names/
+
+*.pt
+*.pth
+*.ckpt
