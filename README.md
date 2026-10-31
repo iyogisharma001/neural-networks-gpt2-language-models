@@ -6,14 +6,14 @@ Hi, I'm **Yogesh**, an Electronics and Communication Engineering undergraduate a
 
 ## What's in this repository
 
-- [`lectures/`](lectures/) - Jupyter notebooks for micrograd and makemore, from scalar backpropagation to character-level language models.
-- [`micrograd/`](micrograd/) - a small scalar autograd engine, neural-network helpers, examples, and tests.
-- [`makemore-master/`](makemore-master/) - character-level language-model code.
-- [`minbpe-master/`](minbpe-master/) - byte-level BPE tokenizer implementations.
-- [`ng-video-lecture-master/`](ng-video-lecture-master/) - small language-model examples from a video lecture.
-- [`build-nanogpt-master/`](build-nanogpt-master/) - a GPT-2-style model training project. Full training needs prepared data, substantial disk space, and a capable GPU.
+- [`lectures/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/lectures) - Jupyter notebooks for micrograd and makemore, from scalar backpropagation to character-level language models.
+- [`micrograd/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/micrograd) - a small scalar autograd engine, neural-network helpers, examples, and tests.
+- [`makemore-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/makemore-master) - character-level language-model code.
+- [`minbpe-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/minbpe-master) - byte-level BPE tokenizer implementations.
+- [`ng-video-lecture-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/ng-video-lecture-master) - small language-model examples from a video lecture.
+- [`build-nanogpt-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/build-nanogpt-master) - a GPT-2-style model training project. Full training needs prepared data, substantial disk space, and a capable GPU.
 
-This is a collection of learning materials and experiments, not one application. Open the README in a project folder for its own setup and run instructions. The top-level [`requirements.txt`](requirements.txt) covers the course notebooks; individual projects can have additional dependencies.
+This is a collection of learning materials and experiments, not one application. Open the README in a project folder for its own setup and run instructions. The top-level [`requirements.txt`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/requirements.txt) covers the course notebooks; individual projects can have additional dependencies.
 
 ## Getting started
 
