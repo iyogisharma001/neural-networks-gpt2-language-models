@@ -6,7 +6,7 @@ Hi, I'm **Yogesh**, an Electronics and Communication Engineering undergraduate a
 
 ## What's in this repository
 
-- [`lectures/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/lectures) - Jupyter notebooks for micrograd and makemore, from scalar backpropagation to character-level language models.
+- [`makemore/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/tree/main/makemore) - Makemore Jupyter notebooks, from bigrams and MLPs to batch normalization, backpropagation, and CNNs.
 - [`micrograd/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/micrograd) - a small scalar autograd engine, neural-network helpers, examples, and tests.
 - [`makemore-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/makemore-master) - character-level language-model code.
 - [`minbpe-master/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/blob/main/minbpe-master) - byte-level BPE tokenizer implementations.
@@ -26,7 +26,7 @@ python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
 
-Open a notebook under `lectures/` and run its cells in order. For the standalone projects, follow their local README instructions. Avoid committing the virtual environment, generated datasets, model checkpoints, or training logs.
+Open a notebook under `makemore/` and run its cells in order. The Makemore notebooks use `names.txt` from that same folder. For the standalone projects, follow their local README instructions. Avoid committing the virtual environment, generated datasets, model checkpoints, or training logs.
 
 ## Credits and licensing
 
