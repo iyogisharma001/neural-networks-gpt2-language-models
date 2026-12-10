@@ -2,8 +2,6 @@
 
 Hi, I'm **Yogesh**, an Electronics and Communication Engineering undergraduate at **BIT Mesra**. I'm learning how neural networks work by studying and running hands-on examples in backpropagation, language modeling, tokenization, and GPT-style models.
 
-**GitHub:** [@iyogisharma001](https://github.com/iyogisharma001)
-
 ## What's in this repository
 
 - [`makemore/`](https://github.com/iyogisharma001/neural-networks-gpt2-language-models/tree/main/makemore) - Makemore Jupyter notebooks, from bigrams and MLPs to batch normalization, backpropagation, and CNNs.
